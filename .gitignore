@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Next.js Build
+.next/
+out/
+
+# TypeScript Build Info
+*.tsbuildinfo
+
+# Local Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Rust Build Artifacts
+contracts/target/
+/Cargo.lock
+test_snapshots/
+
+# Rust local config (linker overrides)
+.cargo/
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store
+.vercel
+
+# Temp install files
+rustup-init.exe
+stellar.exe
+stellar2.exe
+deploy.ps1
+*.tar.gz
+*.zip
+stellar-cli*/
+
+# Markdown files
+*.md
+!README.md
