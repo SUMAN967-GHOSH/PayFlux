@@ -175,19 +175,10 @@ PAYFLUX PAYMENT FLOW
 
 ## 6. Screenshots
 
-### PayFlux Dashboard
-![Web Dashboard 1](assets/web-1.png)
-![Web Dashboard 2](assets/web-2.png)
-
-### Mobile & Responsive UI
-![Mobile UI 1](assets/mob-1.png)
-![Mobile UI 2](assets/mob-2.png)
-
-### Automated Test Pipeline
-![Jest Tests](assets/jest-test.png)
-
-### Contract Deployment Output
-![Soroban Deployment](assets/contracts-deployed.png)
+| PayFlux Dashboard | Mobile & Responsive UI | Automated Testing & Deployment |
+| :---: | :---: | :---: |
+| ![Web Dashboard 1](assets/web-1.png) | ![Mobile UI 1](assets/mob-1.png) | ![Jest Tests](assets/jest-test.png) |
+| ![Web Dashboard 2](assets/web-2.png) | ![Mobile UI 2](assets/mob-2.png) | ![Soroban Deployment](assets/contracts-deployed.png) |
 
 ## 7. HTTP 402 / x402 Payment Flow
 
