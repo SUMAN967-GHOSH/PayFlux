@@ -7,21 +7,12 @@ on:
     branches: [ main ]
 
 jobs:
-  build-and-test:
+  smart-contracts:
+    name: Smart Contracts (Soroban)
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: 'npm'
-
-      - name: Install Node.js dependencies
-        run: npm ci
 
       - name: Setup Rust toolchain
         uses: dtolnay/rust-toolchain@stable
@@ -45,11 +36,44 @@ jobs:
       - name: Build deployable Soroban WASM artifacts
         run: cargo build --manifest-path contracts/Cargo.toml --locked --release --target wasm32v1-none -p data-registry -p access-controller
 
+  frontend-type-check-and-test:
+    name: Frontend Type Check & Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install Node.js dependencies
+        run: npm ci
+
       - name: TypeScript Type Check
         run: npx tsc --noEmit
 
       - name: Run Jest tests
         run: npm run test
+
+  frontend-build:
+    name: Frontend Build (Next.js)
+    runs-on: ubuntu-latest
+    needs: [frontend-type-check-and-test]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install Node.js dependencies
+        run: npm ci
 
       - name: Build Next.js application
         run: npm run build
