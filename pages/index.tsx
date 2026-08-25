@@ -274,9 +274,9 @@ export default function Home() {
   return (
     <div className="relative min-h-screen bg-[#040812] text-slate-100 overflow-x-hidden">
       <Head>
-        <title>x402 Gateway — Stellar Pay-Per-Request</title>
-        <meta name="description" content="A Stellar testnet control room for x402 pay-per-request resource access via Soroban smart contracts." />
-        <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%236366f1'/%3E%3Ccircle cx='32' cy='28' r='12' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M20 40 Q32 52 44 40' fill='none' stroke='%2334d399' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+        <title>PayFlux</title>
+        <meta name="description" content="A Stellar testnet control room for PayFlux pay-per-request resource access via Soroban smart contracts." />
+        <link rel="icon" href="/logo.png" />
       </Head>
 
       {/* Grid background */}
@@ -305,11 +305,11 @@ export default function Home() {
         <nav className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 md:px-6">
           {/* Logo */}
           <a href="#" className="flex items-center gap-3 min-w-0">
-            <div className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#6366f1] to-[#4f46e5] shadow-lg shadow-[rgba(99,102,241,0.4)]">
-              <Zap className="h-5 w-5 text-white" />
+            <div className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/[0.05] border border-white/[0.1] shadow-lg overflow-hidden">
+              <img src="/logo.png" alt="PayFlux Logo" className="h-full w-full object-cover" />
             </div>
             <div className="min-w-0">
-              <span className="block text-sm font-bold text-white leading-none">x402 Gateway</span>
+              <span className="block text-sm font-bold text-white leading-none">PayFlux</span>
               <span className="block text-[10px] text-slate-500 leading-none mt-0.5 font-mono">stellar:testnet</span>
             </div>
           </a>
@@ -753,7 +753,7 @@ export default function Home() {
                 <Zap className="h-4 w-4 text-white" />
               </div>
               <div>
-                <span className="block text-sm font-bold text-white">x402 Gateway</span>
+                <span className="block text-sm font-bold text-white">PayFlux</span>
                 <span className="block text-[11px] text-slate-600">Stellar Testnet Console</span>
               </div>
             </div>
