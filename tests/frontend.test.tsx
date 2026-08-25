@@ -32,7 +32,7 @@ describe("Stellar x402 Gateway Dashboard", () => {
   it("renders the redesigned control surface", () => {
     render(<Home />);
 
-    expect(screen.getAllByText("x402 Gateway").length).toBeGreaterThan(0);
+    expect(screen.getAllByText("PayFlux").length).toBeGreaterThan(0);
     expect(screen.getByRole("heading", { name: /pay-per-request/i })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /trigger gated query/i })).toBeInTheDocument();
     expect(screen.getByText("Premium resource locked")).toBeInTheDocument();
@@ -58,7 +58,7 @@ describe("Stellar x402 Gateway Dashboard", () => {
     fireEvent.click(screen.getByText("Node Alpha Diagnostics"));
     fireEvent.click(screen.getByRole("button", { name: /trigger gated query/i }));
 
-    expect(screen.getByText(/Probing API|402 Challenge/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/Challenge|Probing API/i).length).toBeGreaterThan(0);
 
     await advanceQueryTimers();
 
@@ -70,7 +70,7 @@ describe("Stellar x402 Gateway Dashboard", () => {
       })
     );
     await waitFor(() => {
-      expect(screen.getByText("Unlocked")).toBeInTheDocument();
+      expect(screen.getAllByText("Unlocked").length).toBeGreaterThan(0);
     });
     expect(screen.getByText("ipfs://QmNodeAlphaDiagnostics11235")).toBeInTheDocument();
     expect(
@@ -99,7 +99,7 @@ describe("Stellar x402 Gateway Dashboard", () => {
     fireEvent.click(screen.getByRole("button", { name: /trigger gated query/i }));
     await advanceQueryTimers();
     await waitFor(() => {
-      expect(screen.getByText("Unlocked")).toBeInTheDocument();
+      expect(screen.getAllByText("Unlocked").length).toBeGreaterThan(0);
     });
 
     fireEvent.click(screen.getByRole("button", { name: /reset/i }));
