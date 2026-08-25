@@ -41,3 +41,7 @@ stellar-cli*/
 # Markdown files
 *.md
 !README.md
+
+!CONTRIBUTING.md
+!CODE_OF_CONDUCT.md
+!.github/pull_request_template.md
