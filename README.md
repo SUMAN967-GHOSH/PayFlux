@@ -400,4 +400,4 @@ By standardizing machine-to-machine commerce, PayFlux lays the infrastructural g
 
 ## 26. License
 
-This project is unlicensed and strictly provided as demonstration software. All rights reserved.
+This project is licensed under the [MIT License](LICENSE). Open-source contributions are welcome!
