@@ -24,6 +24,7 @@
 ## 🌐 Live Deployment
 - **PayFlux Dashboard:** [https://pay-flux-pied.vercel.app/](https://pay-flux-pied.vercel.app/)
 - **Uptime Health Check:** [api/health](https://pay-flux-pied.vercel.app/api/health)
+- **PayFlux Demo Video:** [Demo Video](/assets/payflux-walkthrough.mp4)
 - **DataRegistry Contract:** [`CDS4RRUV2YXAOL2IOOSJGTRGMUMOGU2XUVATOXNJIGTWOUVEC755PPNF`](https://stellar.expert/explorer/testnet/contract/CDS4RRUV2YXAOL2IOOSJGTRGMUMOGU2XUVATOXNJIGTWOUVEC755PPNF)
 - **AccessController Contract:** [`CCV4CVTUVNOFSFHTKBDZJ2P7AU3OSPVY4NRCJW4XQ4UYUO2PAFNENKUJ`](https://stellar.expert/explorer/testnet/contract/CCV4CVTUVNOFSFHTKBDZJ2P7AU3OSPVY4NRCJW4XQ4UYUO2PAFNENKUJ)
 
